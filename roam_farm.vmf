@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "5476"
-	"mapversion" "9"
+	"mapversion" "10"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -38,7 +38,7 @@ viewsettings
 world
 {
 	"id" "1"
-	"mapversion" "9"
+	"mapversion" "10"
 	"classname" "worldspawn"
 	"comment" "Decompiled by BSPSource v1.4.7 from roam_farm"
 	"detailmaterial" "detail/detailsprites"
@@ -309848,13 +309848,102 @@ entity
 		"logicalpos" "[6500 6000]"
 	}
 }
+entity
+{
+	"id" "964283"
+	"classname" "func_vehicleclip"
+	"targetname" "EntryVehicleClip"
+	solid
+	{
+		"id" "964281"
+		side
+		{
+			"id" "18935"
+			"plane" "(5808 -3064 68) (6000 -3064 68) (6000 -3232 68)"
+			"material" "TOOLS/TOOLSCLIP"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "18934"
+			"plane" "(5808 -3232 60) (6000 -3232 60) (6000 -3064 60)"
+			"material" "TOOLS/TOOLSCLIP"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "18933"
+			"plane" "(5808 -3064 68) (5808 -3232 68) (5808 -3232 60)"
+			"material" "TOOLS/TOOLSCLIP"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "18932"
+			"plane" "(6000 -3064 60) (6000 -3232 60) (6000 -3232 68)"
+			"material" "TOOLS/TOOLSCLIP"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "18931"
+			"plane" "(6000 -3064 68) (5808 -3064 68) (5808 -3064 60)"
+			"material" "TOOLS/TOOLSCLIP"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "18930"
+			"plane" "(6000 -3232 60) (5808 -3232 60) (5808 -3232 68)"
+			"material" "TOOLS/TOOLSCLIP"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "220 30 220"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
 cameras
 {
 	"activecamera" "0"
 	camera
 	{
-		"position" "[5104.18 -2464.07 126.628]"
-		"look" "[5359.66 -2388.87 121.045]"
+		"position" "[5907.89 -3317.05 149.053]"
+		"look" "[5894.01 -3069.09 52.7209]"
 	}
 }
 cordon
